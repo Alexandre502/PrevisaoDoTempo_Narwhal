@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#121212</color>
+    <color name="muted">#BDBDBD</color>
+    <color name="purple_500">#8E7BFF</color>
+    <color name="purple_700">#6C5CE7</color>
+    <color name="surface_dark">#1E1B2B</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Previsão do Tempo Narwhal</string>
+    <style name="Theme.PrevisaoDoTempo_Narwhal" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+    </style>
+</resources>

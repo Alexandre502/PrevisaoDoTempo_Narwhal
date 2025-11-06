@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+color bg_dark
+color muted
+color purple_500
+color purple_700
+color surface_dark
+color white
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+style Theme.PrevisaoDoTempo_Narwhal
